@@ -93,13 +93,13 @@ POST mode: `sudo python3 lfimap.py "http://site.com/page.php" -D "page=PWN" -a`
 ## General options
 
 ### Specify custom HTTP headers
-`python3 lfimap.py "http://site.com/page.php?vuln=PWN" -H "X-Forwarded-For: 127.0.0.1" -H "Referer: <script>JS</script>"`
+`python3 lfimap.py "http://site.com/page.php?vuln=PWN" -H "Origin: 127.0.0.1" -H "Referer: localhost`
 
 ### Specify cookie for authenticated attacks
 `python3 lfimap.py "http://site.com/page.php?vuln=PWN" -C "PHPSESSID=c3gpqadev85lqon7m902k44uq4"`
 
 ### Specify different User-Agent and Referer headers
-`python3 lfimap.py "http://site.com/page.php?vuln=PWN" --useragent "CUSTOM-USER-AGENT" --referer "CUSTOM-REFERER"`
+`python3 lfimap.py "http://site.com/page.php?vuln=PWN" --useragent "CUSTOM-UA" --referer "CUSTOM-REF"`
 
 ### Specify different testing parameter value
 `python3 lfimap.py "http://site.com/page.php?vuln=TEST" --param=TEST`

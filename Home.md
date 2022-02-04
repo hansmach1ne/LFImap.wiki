@@ -6,6 +6,7 @@ Welcome to the lfimap wiki!
 - [Custom User-Agent and Referer headers](https://github.com/hansmach1ne/lfimap/wiki/Usage#specify-different-user-agent-and-referer-headers)
 - [Custom parameter name - rather than 'PWN'](https://github.com/hansmach1ne/lfimap/wiki/Usage#specify-different-testing-parameter-value)
 - [Automated reverse shell](https://github.com/hansmach1ne/lfimap/wiki/Usage#automated-reverse-shell-attack-using-available-program-on-the-target-system-bashncphpperltelnetpowershell)
+- [-h / --help](https://github.com/hansmach1ne/lfimap/wiki/Usage#usage)
 
 ## Attack options
 - [Filter://](https://github.com/hansmach1ne/lfimap/wiki/Usage#filter)

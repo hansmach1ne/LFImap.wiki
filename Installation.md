@@ -1,6 +1,6 @@
 ### Installation with pip
 
-`pip install lfimap`
+`pip install lfimap`  
 `lfimap -h`
 
 ## Manual install from source code

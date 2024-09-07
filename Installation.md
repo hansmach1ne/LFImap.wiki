@@ -6,7 +6,7 @@
 ## Manual install from source code
 
 `git clone https://github.com/hansmach1ne/LFImap.git`  
-`cd LFImap  
+`cd LFImap`  
 pip install -r requirements.txt`    
 `python3 lfimap/lfimap.py -h`  
 
